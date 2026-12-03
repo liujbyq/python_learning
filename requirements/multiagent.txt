@@ -1,0 +1,8 @@
+# 多智能体框架（不含 MCP 相关，单独一组）
+crewai
+crewai-tools
+autogen-agentchat
+autogen-ext[openai]
+openai-agents
+smolagents
+semantic-kernel

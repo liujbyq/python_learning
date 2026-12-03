@@ -1,0 +1,8 @@
+# Agent 常用工具集成
+duckduckgo-search
+ddgs
+tavily-python
+wikipedia
+beautifulsoup4
+lxml
+arxiv

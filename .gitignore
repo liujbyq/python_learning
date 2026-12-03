@@ -1,0 +1,10 @@
+# 虚拟环境与缓存（体积大，不入库）
+.venv/
+.conda-pkgs/
+.pip-cache/
+.hf-cache/
+.crewai-data/
+.home/
+__pycache__/
+*.pyc
+.env

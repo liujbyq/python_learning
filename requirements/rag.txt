@@ -1,0 +1,5 @@
+# RAG / 向量检索
+chromadb
+faiss-cpu
+sentence-transformers
+pypdf

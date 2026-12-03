@@ -1,0 +1,4 @@
+# MCP（Model Context Protocol）相关——版本约束最易冲突，单独最后装
+mcp
+langchain-mcp-adapters
+pydantic-ai

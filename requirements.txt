@@ -1,0 +1,79 @@
+# ============================================================
+# 手搓Agent —— 全量依赖清单
+# Python 3.11 / macOS arm64
+# 安装： pip install -r requirements.txt
+# ============================================================
+
+# ---------- 基础工具 ----------
+python-dotenv
+pydantic
+pydantic-settings
+requests
+httpx
+aiohttp
+rich
+tqdm
+pyyaml
+tenacity
+jinja2
+click
+typer
+numpy
+pandas
+tiktoken
+
+# ---------- LLM SDK（OpenAI 及国内兼容服务） ----------
+# 注意：openai 最新 3.x 尚不被 crewai / llama-index / openai-agents 支持，钉在 2.x
+openai>=2.45,<3
+anthropic
+dashscope
+zhipuai
+
+# ---------- LangChain 生态 ----------
+langchain
+langchain-core
+langchain-community
+langchain-openai
+langchain-anthropic
+langchain-text-splitters
+langgraph
+langgraph-checkpoint
+langgraph-prebuilt
+langsmith
+
+# ---------- LlamaIndex ----------
+llama-index
+llama-index-core
+llama-index-llms-openai
+llama-index-embeddings-openai
+
+# ---------- 多智能体框架 ----------
+crewai
+crewai-tools
+autogen-agentchat
+autogen-ext[openai]
+openai-agents
+smolagents
+semantic-kernel
+
+# ---------- RAG / 向量检索 ----------
+chromadb
+faiss-cpu
+sentence-transformers
+pypdf
+
+# ---------- Agent 常用工具集成 ----------
+duckduckgo-search
+ddgs
+tavily-python
+wikipedia
+beautifulsoup4
+lxml
+arxiv
+
+# ---------- MCP（Model Context Protocol） ----------
+mcp
+langchain-mcp-adapters
+
+# ---------- 其他 Agent 框架 ----------
+pydantic-ai
