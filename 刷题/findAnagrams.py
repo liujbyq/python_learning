@@ -38,6 +38,7 @@ def findAnagrams(s: str, p: str) -> list[int]:
 findAnagrams("cbaebabacd","abc")
 """
 
+
 from collections import Counter
 def findAnagrams(s: str, p: str) -> list[int]:
     n_s=len(s)
